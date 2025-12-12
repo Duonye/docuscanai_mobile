@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">DocuScan AI</string>
+
+    <!-- About Activity Strings -->
+    <string name="about_title">About DocuScan AI</string>
+    <string name="app_description">DocuScan AI is an intelligent document scanner that uses AI to extract text, generate summaries, and proofread documents. All processing happens on your device for maximum privacy.</string>
+    <string name="team_title">Development Team</string>
+    <string name="team_member">Daniel T. Allison - 1130809 (Section 01)</string>
+    <string name="features_title">Key Features</string>
+    <string name="feature_1">• Text extraction using ML Kit OCR</string>
+    <string name="feature_2">• Document summarization with Gemini Nano</string>
+    <string name="feature_3">• Proofreading suggestions</string>
+    <string name="feature_4">• Camera and gallery integration</string>
+    <string name="feature_5">• Local document storage</string>
+    <string name="back_to_home">Back to Home</string>
+
+    <!-- Main Activity Strings -->
+    <string name="main_title">DocuScan AI</string>
+    <string name="scan_document">Scan Document</string>
+    <string name="view_documents">View Documents</string>
+    <string name="about_app">About App</string>
+
+    <!-- Camera Activity -->
+    <string name="capture">Capture</string>
+    <string name="cancel">Cancel</string>
+    <string name="processing_image">Processing image...</string>
+
+    <!-- Permissions -->
+    <string name="camera_permission_required">Camera permission required</string>
+    <string name="photo_capture_failed">Photo capture failed</string>
+
+    !-- Document List Activity -->
+    <string name="saved_documents">Saved Documents</string>
+    <string name="no_documents">No Documents Yet</string>
+    <string name="scan_first_document">Tap the + button to scan your first document</string>
+    <string name="add_document">Add Document</string>
+    <string name="delete_document">Delete Document</string>
+    <string name="empty_documents">Empty Documents</string>
+
+    <!-- Document Item -->
+    <string name="created">Created:</string>
+    <string name="updated">Updated:</string>
+    <string name="summary">Summary:</string>
+    <string name="proofread">Proofread:</string>
+
+    <!-- Menu -->
+    <string name="sort">Sort</string>
+
+    <string name="group_members_text">Group Members:\n- Daniel T. Allison (1130809, Section 01)\n\nApp Description:\nDocuScan AI is an intelligent document scanner that uses:\n1. ML Kit OCR for text extraction\n2. Gemini Nano for summarization\n3. Local processing for privacy\n4. Room database for storage</string>
+
+    <string name="about_app_text">DocuScan AI - Smart Document Processor\n\nVersion: 1.0\nDeveloped for: INFO-5126 Mobile Development Advanced\n\nFeatures:\n• ML Kit OCR for text extraction\n• Gemini Nano for document summarization\n• On-device processing for privacy\n• Document management with Room Database\n\nTechnologies Used:\n• MVVM Architecture\n• ViewBinding\n• Coroutines\n• Hilt Dependency Injection\n• CameraX\n• ML Kit\n• Room Database\n\nGroup Member:\n• Daniel T. Allison (1130809, Section 01)\n\n© 2025 DocuScan AI. All rights reserved.</string>
+
+    <!-- Add these to your existing strings.xml -->
+    <string name="total_documents">Total: %d</string>
+    <string name="summarized_documents">Summarized: %d</string>
+    <string name="proofread_documents">Proofread: %d</string>
+    <string name="sort_documents">Sort Documents</string>
+    <string name="sort_newest">Newest First</string>
+    <string name="sort_oldest">Oldest First</string>
+    <string name="sort_title_az">Title A-Z</string>
+    <string name="sort_title_za">Title Z-A</string>
+    <string name="sorted_newest">Sorted by newest</string>
+    <string name="sorted_oldest">Sorted by oldest</string>
+    <string name="sorted_title_az">Sorted by title A-Z</string>
+    <string name="sorted_title_za">Sorted by title Z-A</string>
+    <string name="test_document_feature">Test document feature from MainActivity</string>
+    <string name="app_version">Version 1.0</string>
+    <string name="course_info">INFO-5126 Final Project</string>
+    <string name="course_name">Mobile Development Advanced</string>
+    <string name="student_info">Student: Daniel T. Allison</string>
+    <string name="student_details">Student #: 1130809\nSection: 01</string>
+    <string name="technologies_used">Technologies Used:</string>
+    <string name="technologies_list">• MVVM Architecture\n• ViewBinding\n• Coroutines\n• ML Kit OCR\n• Gemini Nano AI\n• Room Database\n• CameraX\n• Hilt DI</string>
+    <string name="document_capture_guide">Document Capture Guide</string>
+    <string name="camera_tips">Camera Tips:</string>
+    <string name="camera_tips_list">• Ensure good lighting\n• Hold device steady\n• Keep document flat\n• Fill frame with document\n• Avoid glare and shadows</string>
+    <string name="best_results">Best Results:</string>
+    <string name="best_results_list">• Printed documents\n• Clear text\n• High contrast\n• Proper alignment\n• Minimal background</string>
+    <string name="capture_info">After capture, text will be automatically extracted using ML Kit OCR and saved to your documents.</string>
+    <string name="ai_processing">AI Processing</string>
+    <string name="generate_summary">Generate Summary</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="scan_new_document">Scan New Document</string>
+    <string name="add_test_document">Add Test Document</string>
+    <string name="document_statistics">Document Statistics</string>
+    <string name="back_to_main">Back to Main</string>
+    <string name="no_documents_yet">No Documents Yet</string>
+    <string name="scan_to_get_started">Scan a document to get started</string>
+    <string name="document_title">Document Title</string>
+    <string name="created_date">Created: Date</string>
+    <string name="original_tab">Original</string>
+    <string name="summary_tab">Summary</string>
+    <string name="proofread_tab">Proofread</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="capture_button">Capture</string>
+    <string name="app_icon_desc">App icon</string>
+    <string name="no_documents_icon_desc">No documents</string>
+    <string name="document_details">Document details</string>
+</resources>
