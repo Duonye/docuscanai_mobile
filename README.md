@@ -1,6 +1,12 @@
 # DocuScanAI
 
-**Project type: Coursework.**
+**Project class: Coursework.**
+
+**Assignment type: Course-assigned individual final project.**
+
+**Build ownership: Individually built.**
+
+The owner confirmed that this was a final project assigned for the course, rather than a project developed progressively through the semester.
 
 An Android coursework document-scanning application with camera capture, OCR, local document storage, and Gemini-powered text features.
 
