@@ -2,6 +2,8 @@
 
 ## Provenance
 
+Project classification: Coursework. The owner confirmed this classification.
+
 INFO-5126 — Mobile Development Advanced, semester 6.
 
 Reviewed source materials are kept in the project owner's `6th/Mob Dev/Materials` folder. Source document names are recorded here so their provenance remains clear without requiring public access to a private Drive folder.
@@ -28,7 +30,7 @@ For split projects, `client:` and `server:` refer to the corresponding companion
 
 ## Evidence quality and repository hygiene
 
-Materials named Plan.txt, Project Logs.txt, or System Design.txt may be templates or incomplete notes. Do not present placeholder content, a proposed architecture, or reconstructed events as an actual delivery history. Record new validation results with their actual date, environment, command, and outcome.
+The obsolete Plan.txt, Project Logs.txt, and System Design.txt placeholders are not maintained. Keep requirements, decisions, and dated verification evidence in the project's current documentation and review records. Do not present reconstructed events or proposed architecture as delivery history.
 
 This reconciliation summarizes course context rather than republishing complete assignment handouts. Keep provided tests, starter code, libraries, and their notices attributable to their original sources. Do not add a blanket license to material whose ownership has not been established.
 
