@@ -1,5 +1,13 @@
 # DocuScanAI
 
+**Project class: Coursework.**
+
+**Assignment type: Course-assigned individual final project.**
+
+**Build ownership: Individually built.**
+
+The owner confirmed that this was a final project assigned for the course, rather than a project developed progressively through the semester.
+
 An Android coursework document-scanning application with camera capture, OCR, local document storage, and Gemini-powered text features.
 
 INFO-5126 — Mobile Development Advanced, semester 6.
@@ -34,7 +42,7 @@ Existing Gradle test entry points are `testDebugUnitTest` and `connectedDebugAnd
 
 ## Project materials and status
 
-See [the materials reconciliation](docs/materials.md) for requirement/source mappings, provenance, and known discrepancies. This is a coursework/personal-project archive under review; no passing build, complete rubric compliance, live deployment, or performance result is asserted by this documentation update.
+See [the materials reconciliation](docs/materials.md) for requirement/source mappings, provenance, and known discrepancies. This coursework archive is under review; no passing build, complete rubric compliance, live deployment, or performance result is asserted by this documentation update.
 
 ## Contributing and attribution
 
