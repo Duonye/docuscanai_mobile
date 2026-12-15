@@ -2,17 +2,17 @@
 
 ## Provenance
 
-**Project class: Coursework.**
+**Use-case class: Personal — personal document scanning and management.**
 
 **Assignment type: Course-assigned individual final project.**
 
-**Build ownership: Individually built.**
+**Implementation: Individually built.**
 
-The owner confirmed that this was a final project assigned for the course, rather than a project developed progressively through the semester.
+Developed individually as the course's final project, rather than progressively through the semester.
 
 INFO-5126 — Mobile Development Advanced, semester 6.
 
-Reviewed source materials are kept in the project owner's `6th/Mob Dev/DocuScanAI/Materials` folder. Source document names are recorded here so their provenance remains clear without requiring public access to a private Drive folder.
+Reviewed source materials are kept in the private `6th/Mob Dev/DocuScanAI/Materials` folder. Source document names are recorded here so their provenance remains clear without requiring public access to a private Drive folder.
 
 - INFO-5126 ProjectF2025.docx
 
